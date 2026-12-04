@@ -1,0 +1,21 @@
+@base = http://localhost:9098
+
+### get by id
+GET {{base}}/api/v1/ticket/1
+Accept: application/json
+
+### get all
+GET {{base}}/api/v1/ticket
+Accept: application/json
+
+### create
+POST {{base}}/api/v1/ticket
+Accept: application/json
+Content-Type: application/json
+
+{
+    "id": 2,
+    "evenName": "Mpl Id",
+    "price": 80000,
+    "availableStock": 10
+}
